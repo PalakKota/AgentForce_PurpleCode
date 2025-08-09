@@ -1,0 +1,4 @@
+CustomerID,Name,Age,Gender,Job,Location,Review,Needs,PreferredChannels
+1,Suman Gupta,40,Female,Home Chef,Delhi,"I value organic ingredients and timely delivery.","Organic, quick delivery","WhatsApp, Instagram"
+2,Kamlesh Patel,52,Male,Restaurant Owner,Ahmedabad,"Bulk pricing and flexible payment are necessary.","Bulk pricing, flexible payment","Email, Phone"
+3,Nikita Shah,33,Female,Blogger,Pune,"Seasonal recipes and easy order tracking are important!","Seasonal offers, live tracking","Instagram, Email"

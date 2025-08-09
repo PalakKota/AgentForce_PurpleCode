@@ -1,0 +1,4 @@
+CustomerID,Name,Age,Gender,Job,Location,Review,Needs,PreferredChannels
+1,Amar Jain,34,Male,Cloud Architect,Bangalore,"I prefer online subscriptions for instant activation and hate delayed support.","Reliable service, instant activation, strong security","Email, LinkedIn"
+2,Lakshmi Rao,28,Female,Data Analyst,Pune,"I rely on mobile apps for all my tasks and want integrations with Excel.","Mobile access, Excel integration","Email, WhatsApp"
+3,Sohail Shaikh,41,Male,IT Manager,Hyderabad,"I'm interested in annual deals and responsive support teams.","Good deals, responsive support","LinkedIn, Webinars"

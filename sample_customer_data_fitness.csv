@@ -1,0 +1,4 @@
+CustomerID,Name,Age,Gender,Job,Location,Review,Needs,PreferredChannels
+1,Anil Menon,37,Male,Yoga Trainer,Bangalore,"I want workout plans that are easy for clients to follow.","Simple routines, visual guides","YouTube, WhatsApp"
+2,Shreya Dave,30,Female,Fitness Enthusiast,Kolkata,"I get bored easily and need variety in workouts.","Variety, motivation","Instagram, Telegram"
+3,Sunil Kumar,46,Male,Gym Owner,Jaipur,"I trust brands that offer group discounts and quick equipment installation.","Group discounts, quick setup","Email, Facebook"
