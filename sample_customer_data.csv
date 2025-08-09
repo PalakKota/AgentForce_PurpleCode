@@ -1,0 +1,6 @@
+CustomerID,Name,Age,Gender,Job,Location,Review,Needs,PreferredChannels
+1,John Smith,32,Male,Software Engineer,San Francisco,"I often work long hours and don’t have time to shop in stores. I look for products that save me time and are easy to use.","Convenience, time-saving, tech integration","Email, Social Media"
+2,Sarah Lee,27,Female,Marketing Manager,New York,"I love discovering new brands on Instagram but I need fast delivery and trendy styles.","Fast delivery, fashion trends","Instagram, TikTok"
+3,Michael Brown,45,Male,Small Business Owner,Chicago,"I want reliable suppliers and tools to grow my business. High quality is more important than low prices.","Reliability, quality service","Email, LinkedIn"
+4,Emily Davis,38,Female,Teacher,Austin,"I care about eco-friendly products and prefer brands with a social cause.","Eco-friendly, sustainability","Facebook, Email"
+5,Dave Wilson,29,Male,Fitness Trainer,Los Angeles,"I like fitness products that help me track my progress and share results with clients.","Performance tracking, client sharing","Instagram, YouTube"
